@@ -4,6 +4,8 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="سباق التفادي 3D"
+        android:icon="@drawable/ic_launcher"
+        android:roundIcon="@drawable/ic_launcher"
         android:usesCleartextTraffic="true"
         android:hardwareAccelerated="true">
 
